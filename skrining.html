@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nilai 18 gejala pernapasan Anda dengan slider 0–100, lalu dapatkan ranking indikasi penyakit.">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>Skrining Gejala — NapasSehat</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="skrining">
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        <span class="brand-text">NapasSehat<small>Deteksi Dini ISPA</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Beranda</a>
+        <a href="skrining.html" class="aktif" aria-current="page">Skrining</a>
+        <a href="landasan.html">Landasan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-head">
+      <span class="badge"><span class="dot"></span> Langkah 1 dari 2</span>
+      <h1>Skrining Gejala</h1>
+      <p class="lead">Geser slider sesuai kondisi Anda.
+        <strong>0 = tidak ada</strong>, <strong>100 = sangat parah</strong>.</p>
+    </div>
+
+    <div class="progress-card">
+      <div class="progress-head">
+        <span>Gejala terisi</span>
+        <strong id="progress-teks">0 / 18</strong>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Gejala terisi" aria-valuemin="0" aria-valuemax="18" aria-valuenow="0" id="progress-track">
+        <span id="progress-bar"></span>
+      </div>
+      <p class="progress-hint">Isi minimal satu gejala untuk memulai deteksi. Gejala lain boleh dibiarkan 0.</p>
+    </div>
+
+    <div id="daftar-gejala" class="gejala-list"></div>
+
+    <div class="aksi aksi-sticky">
+      <button class="btn" id="btn-deteksi" type="button">
+        Deteksi Sekarang
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <button class="btn btn-sekunder" id="btn-reset" type="button">Reset</button>
+    </div>
+
+    <div class="disclaimer" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><strong>Disclaimer medis:</strong> Hasil skrining ini bukan diagnosis medis.
+        Konsultasikan dengan dokter untuk pemeriksaan lebih lanjut.</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        NapasSehat
+      </span>
+      <p class="footer-note">Skrining awal · bukan diagnosis medis</p>
+    </div>
+  </footer>
+
+  <script src="js/knowledge.js"></script>
+  <script src="js/fuzzy.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

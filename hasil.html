@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ranking indikasi penyakit pernapasan berdasarkan perhitungan Fuzzy Mamdani.">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>Hasil Deteksi — NapasSehat</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="hasil">
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        <span class="brand-text">NapasSehat<small>Deteksi Dini ISPA</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Beranda</a>
+        <a href="skrining.html">Skrining</a>
+        <a href="landasan.html">Landasan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-head">
+      <span class="badge"><span class="dot"></span> Langkah 2 dari 2</span>
+      <h1>Hasil Deteksi</h1>
+      <p class="lead">Ranking derajat keyakinan 6 penyakit pernapasan (0–100%).</p>
+    </div>
+
+    <div class="disclaimer" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><strong>Disclaimer medis:</strong> Hasil ini hanya indikasi awal berdasarkan
+        perhitungan Fuzzy Mamdani dan <strong>bukan diagnosis medis</strong>.
+        Segera temui dokter bila gejala berat atau tidak membaik.</div>
+    </div>
+
+    <div id="ringkasan-hasil"></div>
+    <div id="panduan-pasien"></div>
+    <div id="gejala-dilaporkan"></div>
+    <div id="daftar-hasil"></div>
+
+    <section class="cara-baca card" aria-label="Cara membaca hasil">
+      <span class="eyebrow">Cara membaca hasil</span>
+      <h2>Angka ini artinya apa?</h2>
+      <p class="meta">Skor 0–100 menunjukkan seberapa cocok pola gejala Anda dengan
+        aturan tiap penyakit. Angka ini <strong>bukan probabilitas</strong> dan
+        <strong>bukan diagnosis pasti</strong>.</p>
+      <div class="baca-grid">
+        <div class="baca-item">
+          <strong>Tinggi</strong>
+          <span>≥ 75</span>
+          <p>Pola gejala sangat cocok dengan penyakit ini. Disarankan konsultasi ke tenaga kesehatan.</p>
+        </div>
+        <div class="baca-item">
+          <strong>Sedang</strong>
+          <span>45 – 74</span>
+          <p>Ada kecocokan yang perlu dipantau. Konsultasi bila keluhan berlanjut atau memberat.</p>
+        </div>
+        <div class="baca-item">
+          <strong>Rendah</strong>
+          <span>&lt; 45</span>
+          <p>Kecocokan rendah. Tetap waspada dan isi ulang bila gejala berubah.</p>
+        </div>
+      </div>
+      <p class="baca-note">Buka “Penjelasan &amp; saran untuk pasien” pada tiap penyakit
+        untuk membaca definisi, gejala khas, tindak lanjut, dan tanda bahaya.
+        Bagian “Rincian perhitungan” menampilkan rule serta nilai α yang aktif.</p>
+    </section>
+
+    <div class="aksi">
+      <a class="btn" href="skrining.html">
+        Ulangi Deteksi
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      </a>
+      <button class="btn btn-sekunder" id="btn-cetak" type="button">Cetak Hasil</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        NapasSehat
+      </span>
+      <p class="footer-note">Skrining awal · bukan diagnosis medis</p>
+    </div>
+  </footer>
+
+  <script src="js/knowledge.js"></script>
+  <script src="js/fuzzy.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Landasan ilmiah sistem deteksi dini penyakit pernapasan: Wiweka (2013), Hanif et al. (2024), dan Darsin & Afandi (2024).">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>Landasan Ilmiah — NapasSehat</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="landasan">
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        <span class="brand-text">NapasSehat<small>Deteksi Dini ISPA</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Beranda</a>
+        <a href="skrining.html">Skrining</a>
+        <a href="landasan.html" class="aktif" aria-current="page">Landasan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <span class="badge"><span class="dot"></span> Referensi &amp; Metodologi</span>
+      <h1>Landasan Ilmiah</h1>
+      <p class="lead">Sistem ini dibangun di atas tiga publikasi ilmiah dengan pembagian
+        peran yang jelas: metode, data gejala, dan justifikasi pemilihan Mamdani.</p>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">Pembagian Peran</span>
+        <h2>Kontribusi tiap jurnal</h2>
+      </div>
+      <div class="table-card">
+        <div class="tabel-wadah">
+          <table>
+            <thead>
+              <tr><th>Jurnal</th><th>Peran</th><th>Yang Diadopsi</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Wiweka (2013)</td>
+                <td>Metode &amp; Domain</td>
+                <td>Metode fuzzy, domain 6 penyakit ISPA, konsep sistem pakar</td>
+              </tr>
+              <tr>
+                <td>Hanif et al. (2024)</td>
+                <td>Data Gejala &amp; Validasi</td>
+                <td>Variabel input gejala, Fuzzy Mamdani untuk ISPA, akurasi 100% (30 data uji)</td>
+              </tr>
+              <tr>
+                <td>Darsin &amp; Afandi (2024)</td>
+                <td>Justifikasi Metode</td>
+                <td>Mamdani lebih stabil (0,70–1,00) vs Certainty Factor</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">Detail Jurnal</span>
+        <h2>Ringkasan dan adopsi</h2>
+      </div>
+
+      <article class="article-card">
+        <h3>Jurnal 1 — Metode &amp; Domain Utama</h3>
+        <div class="meta-list">
+          <span><b>Judul:</b> Sistem Pakar Diagnosa Infeksi Saluran Pernafasan Akut (ISPA) Menggunakan Logika Fuzzy</span>
+          <span><b>Penulis:</b> Wiweka, E. P.</span>
+          <span><b>Jurnal:</b> JUSTIN (Jurnal Sistem dan Teknologi Informasi), Universitas Tanjungpura</span>
+          <span><b>Tahun:</b> 2013</span>
+          <span><b>Link:</b> <a href="https://jurnal.untan.ac.id/index.php/justin/article/view/1120" target="_blank" rel="noopener">jurnal.untan.ac.id/index.php/justin/article/view/1120</a></span>
+        </div>
+        <p><strong>Ringkasan:</strong> Penelitian ini membangun sistem pakar untuk mendiagnosis
+           infeksi saluran pernapasan akut (ISPA) dengan logika fuzzy. Pengetahuan dokter
+           diformulasikan ke dalam sistem sehingga mampu memberikan keluaran berupa nama penyakit
+           beserta solusi pencegahannya. Domain penyakit mencakup influenza, sinusitis, faringitis,
+           laringitis, bronkitis, dan pneumonia.</p>
+        <strong>Yang diadopsi dalam sistem ini:</strong>
+        <ul class="adopsi">
+          <li>Metode logika fuzzy sebagai dasar penalaran</li>
+          <li>Domain 6 penyakit ISPA (influenza, sinusitis, faringitis, laringitis, bronkitis, pneumonia)</li>
+          <li>Konsep sistem pakar (pengetahuan dokter diformulasikan ke sistem)</li>
+          <li>Keluaran berupa nama penyakit dan arahan pencegahan/tindak lanjut</li>
+        </ul>
+      </article>
+
+      <article class="article-card">
+        <h3>Jurnal 2 — Data Gejala &amp; Validasi Fuzzy Mamdani</h3>
+        <div class="meta-list">
+          <span><b>Judul:</b> Analisis Perbandingan Single Membership Function dan Double Membership Function pada Diagnosis Penyakit ISPA</span>
+          <span><b>Penulis:</b> Hanif, M. F., Pratiwi, H. S., &amp; Tursina</span>
+          <span><b>Jurnal:</b> JEPIN (Jurnal Edukasi dan Penelitian Informatika), Universitas Tanjungpura</span>
+          <span><b>Tahun:</b> 2024</span>
+        </div>
+        <p><strong>Ringkasan:</strong> Penelitian ini membandingkan penggunaan single dan double
+           membership function pada diagnosis ISPA dengan metode Fuzzy Mamdani. Variabel input
+           berupa gejala ISPA seperti batuk, demam, pilek, frekuensi napas, dan tarikan dinding dada.
+           Hasil pengujian terhadap 30 data uji dilaporkan sesuai 100% dengan diagnosis dokter.</p>
+        <strong>Yang diadopsi dalam sistem ini:</strong>
+        <ul class="adopsi">
+          <li>Variabel input gejala ISPA (batuk, demam, pilek, dan lainnya)</li>
+          <li>Penggunaan Fuzzy Mamdani untuk diagnosis ISPA</li>
+          <li>Rujukan validasi: akurasi 100% dari 30 data uji terhadap diagnosis dokter</li>
+        </ul>
+      </article>
+
+      <article class="article-card">
+        <h3>Jurnal 3 — Justifikasi Pemilihan Mamdani</h3>
+        <div class="meta-list">
+          <span><b>Judul:</b> Analisis Komparatif Metode Certainty Factor dan Fuzzy Mamdani pada Sistem Pakar Diagnosis Penyakit Paru-Paru</span>
+          <span><b>Penulis:</b> Darsin &amp; Afandi, A.</span>
+          <span><b>Jurnal:</b> JOISM, Universitas Amikom Yogyakarta</span>
+          <span><b>Tahun:</b> 2024</span>
+        </div>
+        <p><strong>Ringkasan:</strong> Penelitian ini membandingkan metode Certainty Factor dan
+           Fuzzy Mamdani pada sistem pakar diagnosis penyakit paru-paru. Fuzzy Mamdani dilaporkan
+           lebih stabil dan konsisten, dengan rentang nilai 0,70–1,00, dalam menangani
+           ketidakpastian gejala medis.</p>
+        <strong>Yang diadopsi dalam sistem ini:</strong>
+        <ul class="adopsi">
+          <li>Argumen pemilihan Fuzzy Mamdani sebagai metode utama</li>
+          <li>Dasar bahwa Mamdani lebih stabil dan konsisten dibanding Certainty Factor</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">Transparansi</span>
+        <h2>Catatan metodologi</h2>
+      </div>
+      <div class="article-card">
+        <p style="margin:0">Data gejala (G01–G18) diadaptasi dari variabel input Hanif et al. (2024)
+           dan gejala umum ISPA. Rule base (R01–R25) disusun berdasarkan kaidah Fuzzy Mamdani
+           (Kusumadewi, 2003, yang dirujuk jurnal Wiweka). Fungsi keanggotaan mengikuti standar
+           Mamdani. Sistem ini bukan diagnosis medis — hanya skrining awal.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">Glosarium</span>
+        <h2>Istilah yang perlu diketahui</h2>
+        <p>Penjelasan singkat agar hasil perhitungan mudah dipahami pasien maupun penguji.</p>
+      </div>
+      <div class="glossary-grid">
+        <article class="glossary-item">
+          <h3>Fuzzifikasi</h3>
+          <p>Mengubah nilai tegas 0–100 menjadi derajat keanggotaan pada himpunan ringan, sedang, dan berat.</p>
+        </article>
+        <article class="glossary-item">
+          <h3>Fungsi keanggotaan</h3>
+          <p>Kurva segitiga atau trapesium yang menentukan seberapa besar suatu nilai termasuk ringan, sedang, atau berat.</p>
+        </article>
+        <article class="glossary-item">
+          <h3>Rule base</h3>
+          <p>Kumpulan aturan JIKA–MAKA yang menghubungkan pola gejala dengan kemungkinan penyakit.</p>
+        </article>
+        <article class="glossary-item">
+          <h3>Agregasi</h3>
+          <p>Menggabungkan hasil semua aturan yang menyala menggunakan operator MAX untuk tiap kategori output.</p>
+        </article>
+        <article class="glossary-item">
+          <h3>Defuzzifikasi Centroid</h3>
+          <p>Menghitung nilai tegas dari area hasil agregasi, sehingga diperoleh satu skor 0–100.</p>
+        </article>
+        <article class="glossary-item">
+          <h3>Derajat keyakinan</h3>
+          <p>Skor akhir kecocokan pola gejala. Bukan probabilitas penyakit dan bukan diagnosis medis.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">Referensi Pendukung</span>
+        <h2>Bacaan lanjutan</h2>
+      </div>
+      <div class="article-card">
+        <ul class="adopsi" style="margin:0">
+          <li>Arhami, M. (2005). <em>Konsep Dasar Sistem Pakar</em>. Bandung: Informatika.</li>
+          <li>Kusumadewi, S. (2003). <em>Artificial Intelligence (Teknik dan Aplikasinya)</em>. Yogyakarta: Graha Ilmu.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="disclaimer" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><strong>Disclaimer medis:</strong> Sistem ini hanya alat skrining awal dan
+        <strong>bukan pengganti diagnosis dokter</strong>.</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        NapasSehat
+      </span>
+      <p class="footer-note">Skrining awal · bukan diagnosis medis</p>
+    </div>
+  </footer>
+</body>
+</html>

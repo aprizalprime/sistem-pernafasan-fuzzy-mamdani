@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Skrining awal penyakit pernapasan (ISPA) dengan metode Fuzzy Mamdani. Gratis, tanpa pendaftaran.">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>NapasSehat — Deteksi Dini Penyakit Pernapasan</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-halaman="index">
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        <span class="brand-text">NapasSehat<small>Deteksi Dini ISPA</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="aktif" aria-current="page">Beranda</a>
+        <a href="skrining.html">Skrining</a>
+        <a href="landasan.html">Landasan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge"><span class="dot"></span> Skrining awal · Gratis</span>
+        <h1>Kenali gejala,<br><span class="grad-text">jaga pernapasan.</span></h1>
+        <p class="lead">Deteksi dini penyakit pernapasan dengan metode Fuzzy Mamdani.
+           Cukup nilai tingkat keparahan gejala, dan sistem menghitung indikasi
+           terkuat untuk Anda dalam hitungan detik.</p>
+        <div class="hero-actions">
+          <a class="btn" href="skrining.html">
+            Mulai Deteksi
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-sekunder" href="landasan.html">Pelajari Metode</a>
+        </div>
+        <p class="hero-note">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Tanpa pendaftaran</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 25 aturan Mamdani</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Hasil instan</span>
+        </p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <div class="preview-card">
+          <div class="preview-top">
+            <span class="pulse"></span> Hasil Skrining
+            <span class="pill">Tinggi</span>
+          </div>
+          <div class="preview-title">Pneumonia</div>
+          <div class="preview-score">80.8%</div>
+          <div class="preview-bar"><span></span></div>
+          <div class="preview-list">
+            <div><b>Influenza</b><span>0.0%</span></div>
+            <div><b>Sinusitis</b><span>0.0%</span></div>
+            <div><b>Bronkitis</b><span>0.0%</span></div>
+          </div>
+        </div>
+        <div class="float-chip chip-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v1H6a2 2 0 0 0-2 2v3H3a2 2 0 0 0 0 4h1v3a2 2 0 0 0 2 2h3v1a3 3 0 0 0 6 0v-1h3a2 2 0 0 0 2-2v-3h1a2 2 0 0 0 0-4h-1V8a2 2 0 0 0-2-2h-3V5a3 3 0 0 0-3-3Z"/></svg>
+          Fuzzy Mamdani
+        </div>
+        <div class="float-chip chip-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+          Defuzzifikasi Centroid
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Ringkasan sistem">
+      <div class="stat">
+        <span class="stat-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+        </span>
+        <div><strong>6</strong><span>Penyakit ISPA</span></div>
+      </div>
+      <div class="stat">
+        <span class="stat-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h10M9 12h10M9 19h10"/><path d="M4 5h.01M4 12h.01M4 19h.01"/></svg>
+        </span>
+        <div><strong>18</strong><span>Gejala dinilai</span></div>
+      </div>
+      <div class="stat">
+        <span class="stat-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+        </span>
+        <div><strong>25</strong><span>Aturan fuzzy</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">Cara Kerja</span>
+        <h2>Tiga langkah menuju hasil</h2>
+        <p>Prosesnya transparan: dari penilaian gejala hingga skor keyakinan tiap penyakit.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="step-num">1</span>
+          <h3>Nilai gejala</h3>
+          <p>Geser slider 0–100 untuk 18 gejala sesuai kondisi yang Anda rasakan.</p>
+        </article>
+        <article class="step">
+          <span class="step-num">2</span>
+          <h3>Fuzzifikasi &amp; rule base</h3>
+          <p>Nilai tegas diubah menjadi derajat keanggotaan, lalu 25 aturan dievaluasi dengan operator MIN.</p>
+        </article>
+        <article class="step">
+          <span class="step-num">3</span>
+          <h3>Defuzzifikasi Centroid</h3>
+          <p>Hasil agregasi dihitung menjadi skor 0–100 dan diurutkan sebagai ranking indikasi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <span class="eyebrow">Landasan Ilmiah</span>
+        <h2>Dibangun di atas riset</h2>
+        <p>Tiga publikasi dengan pembagian peran yang jelas: metode, data gejala, dan justifikasi.</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card">
+          <span class="journal-tag">Metode &amp; Domain</span>
+          <h3>Wiweka (2013)</h3>
+          <p>Logika fuzzy, domain 6 penyakit ISPA, dan konsep sistem pakar.</p>
+        </article>
+        <article class="journal-card">
+          <span class="journal-tag">Data &amp; Validasi</span>
+          <h3>Hanif et al. (2024)</h3>
+          <p>Variabel input gejala dan Fuzzy Mamdani untuk diagnosis ISPA.</p>
+        </article>
+        <article class="journal-card">
+          <span class="journal-tag">Justifikasi</span>
+          <h3>Darsin &amp; Afandi (2024)</h3>
+          <p>Mamdani lebih stabil dan konsisten dibanding Certainty Factor.</p>
+        </article>
+      </div>
+      <a class="section-link" href="landasan.html">Baca landasan ilmiah selengkapnya
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </section>
+
+    <div class="disclaimer" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><strong>Disclaimer medis:</strong> Sistem ini hanya alat skrining awal dan
+        <strong>bukan pengganti diagnosis dokter</strong>. Jika gejala berat atau berlanjut,
+        segera konsultasikan ke tenaga kesehatan.</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.2-5 3.4 10L14 12h8"/></svg>
+        </span>
+        NapasSehat
+      </span>
+      <p class="footer-note">Sistem Deteksi Dini Penyakit Pernapasan — Fuzzy Mamdani Berbasis Web</p>
+    </div>
+  </footer>
+</body>
+</html>
